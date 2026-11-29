@@ -174,6 +174,7 @@ Every MCP server listed here carries two independent ratings maintained by Ralph
 - [Healthcare Data MCP](https://github.com/ajhcs/healthcare-data-mcp) - Eighteen local MCP servers for US public healthcare market intelligence spanning facilities, ownership, quality metrics, claims, workforce, research, and compliance screening (`L2` `C` `Python`).
 - [Oura MCP Server](https://github.com/schimmmi/oura-mcp-server) - Oura Ring health intelligence with chronotype classification, personalized sleep-need detection, 7-day forecasts, and multi-signal illness detection with 1-2 day advance warning (`L3` `D` `Python`).
 - [PopHIVE MCP Server](https://github.com/Cicatriiz/pophive-mcp-server) - Yale PopHIVE population health data for community health analysis and value-based care (`L3` `B` `JavaScript`).
+- [WageVitals MCP](https://github.com/open-us-data/wagevitals-mcp) - US healthcare workforce data for six entry-level roles (CNA, phlebotomist, medical assistant, EMT, dental assistant, pharmacy technician): BLS OEWS pay by state and metro area, nurse aide certification rules by state with the official source and check date, and California's state-approved CNA training programs, read-only public data (`L2` `C` `JavaScript`).
 - [WHO GHO MCP](https://github.com/cyanheads/who-gho-mcp-server) - WHO Global Health Observatory indicators by country, region, year, and demographic (`L2` `B` `TypeScript`).
 
 ## Workflow Bundles
