@@ -210,6 +210,8 @@ All HIPAA compliance levels and clinical validity scores are point-in-time archi
 
 Several FHIR MCP servers in this list directly support compliance with CMS-0057-F (Interoperability and Prior Authorization) and HTI-1 (Health Data, Technology, and Interoperability) federal mandates effective 2026-2027.
 
+- [PeptideCompare.co](https://peptidecompare.co/assistants) - Free remote Streamable HTTP MCP server (`https://peptidecompare.co/mcp`, no API key, no PHI) providing verified US prescribing telehealth clinic cash prices across 25+ peptides and NAD+ (455 clinics), FDA 503A/503B regulatory standing, PubMed/ClinicalTrials.gov counts, and third-party COA lab rates (excludes research-use-only vendors).
+
 ## Contributing
 
 See [contributing.md](contributing.md) for how to submit a healthcare MCP server to this list.
