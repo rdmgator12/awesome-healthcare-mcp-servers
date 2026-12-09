@@ -130,6 +130,7 @@ Every MCP server listed here carries two independent ratings maintained by Ralph
 - [K01 MCP Server](https://github.com/K01labs/k01-mcp-server) - Differentially-private synthetic FHIR cohort generation and querying across R4/R5 with demographic and clinical constraints, deterministic seeding, and zero real-patient-data exposure for CI/CD, dev, and analytics (`L3` `C`).
 - [OMOP MCP](https://github.com/OHNLP/omop_mcp) - OMOP concept mapping via LLMs by Mayo Clinic NLP group for clinical data standardization (`L2` `B` `Python`).
 - [PyOMOP](https://github.com/dermatologist/pyomop) - OHDSI/OMOP clinical data management with FHIR import for observational research (`L3` `B` `Python`).
+- [Rōvn Healthcare Operations MCP](https://github.com/Rovnorg/healthcare-ops-mcp) - Zero-auth, zero-PHI healthcare licensing and compliance MCP server (local zero-dep Node.js stdio/HTTP with 9 standalone tools plus free hosted Streamable-HTTP endpoint at rovn.to/api/mcp with 12 tools) covering live CMS Medicare revalidation and NPPES v2.1 lookups, 51-jurisdiction state licensing boards and NP/PA CPA statutes, all 17 US healthcare interstate compacts, OIG LEIE exclusion checklists, and 42 CFR 483 SNF onboarding tracks (`L2` `C` `JavaScript`).
 
 ## Life Sciences and Research
 
