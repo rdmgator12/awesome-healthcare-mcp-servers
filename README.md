@@ -98,6 +98,7 @@ Every MCP server listed here carries two independent ratings maintained by Ralph
 - [Pipeworx Medical Codes MCP](https://github.com/pipeworx-io/mcp-medical-codes) - Keyless ICD-10, LOINC, and RxTerms clinical-term search via the Pipeworx hosted gateway or self-hosted; distinct from the offline cyanheads Medical Codes MCP under Revenue Cycle Management (`L2` `C` `TypeScript`).
 - [RxNorm MCP](https://github.com/pipeworx-io/mcp-rxnorm) - Wraps the NLM RxNav REST API for RxNorm drug-terminology normalization — concept lookup, brand/ingredient mapping, and nomenclature standardization with a natural-language gateway that auto-selects tools (free, no auth) (`L2` `B` `TypeScript`).
 - [SNOMED CT MCP](https://github.com/eigenbau/mcp-snomed-ct) - SNOMED CT concept lookup via FHIR R4 terminology server for clinical coding (`L2` `A` `Python`).
+- [YPipe Open Medical Reasoning MCP](https://ypipe.com/mcp/) - Local-first deterministic neuro-symbolic clinical reasoning and WHO ATC drug-interaction MCP server ([open-medical-reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning): 34,658 RDF triples, OTC mg decomposition, PHPT/NHPT exclusion gates, zero cloud PHI egress).
 
 ## FHIR and Health Data Interoperability
 
