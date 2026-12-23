@@ -64,6 +64,7 @@ Every MCP server listed here carries two independent ratings maintained by Ralph
 - [Medical Codes MCP](https://github.com/cyanheads/medical-codes-mcp-server) - ICD-10-CM/PCS and HCPCS Level II lookup, billability checks, hierarchy browsing, and code mapping; offline embedded dataset, no API key (`L2` `C` `TypeScript`).
 - [Medicare MCP](https://github.com/openpharma-org/medicare-mcp) - CMS Medicare provider services, prescriber data, hospital utilization, drug spending, and Part B ASP pricing via the Socrata API with quarterly automated updates (`L2` `C` `JavaScript`).
 - [NPI Providers MCP](https://github.com/cyanheads/npi-providers-mcp-server) - US provider lookup through the NPPES NPI Registry with NUCC taxonomy resolution (`L2` `C` `TypeScript`).
+- [OnlineTherapy.me MCP](https://onlinetherapy.me/mcp) - Public read-only Streamable HTTP MCP server (`https://onlinetherapy.me/api/mcp`, no PHI, no API key) providing verified CY 2026-2027 CMS Medicare psychotherapy CPT 90837/90834/90792 reimbursement across all 109 localities, 45-state Medicaid FFS psychotherapy rates, and commercial insurance acceptance and pricing across 104 US telehealth therapy and psychiatry platforms (`L2` `C`).
 - [ReimbursementEngine](https://github.com/rdmgator12/RE-MCP-) - Medicare coverage determination, ICD-10 coding, NPI validation, payer policy analysis, PubMed search, and bioRxiv/medRxiv preprint search across 18 tools (`L4` `C`).
 
 ## Clinical Decision Support
