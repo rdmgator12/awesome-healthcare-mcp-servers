@@ -130,6 +130,7 @@ Every MCP server listed here carries two independent ratings maintained by Ralph
 - [K01 MCP Server](https://github.com/K01labs/k01-mcp-server) - Differentially-private synthetic FHIR cohort generation and querying across R4/R5 with demographic and clinical constraints, deterministic seeding, and zero real-patient-data exposure for CI/CD, dev, and analytics (`L3` `C`).
 - [OMOP MCP](https://github.com/OHNLP/omop_mcp) - OMOP concept mapping via LLMs by Mayo Clinic NLP group for clinical data standardization (`L2` `B` `Python`).
 - [PyOMOP](https://github.com/dermatologist/pyomop) - OHDSI/OMOP clinical data management with FHIR import for observational research (`L3` `B` `Python`).
+- [Veil](https://github.com/ManojDevarajulu/Veil) - Local-first clinical note de-identification workbench with a zero-dependency stdio MCP server (`veil_detect`, `veil_redact`, `veil_restore`, `veil_audit`), fail-closed `strict_review` gating, Presidio plus optional 33M clinical NER, US Safe Harbor and EU GDPR rewrites, and a zero-egress browser preview with in-memory reply restoration (`Python` `TypeScript`).
 
 ## Life Sciences and Research
 
